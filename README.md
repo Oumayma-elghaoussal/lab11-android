@@ -135,3 +135,11 @@ L'application doit :
 - ✅ Envoyer les données (lat, lng, date, device ID) au serveur PHP
 - ✅ Insérer les coordonnées dans la table `position` de MySQL
 - ✅ Afficher la confirmation du serveur dans l'interface
+
+
+<img width="644" height="1078" alt="image" src="https://github.com/user-attachments/assets/d5b1d78b-b07e-40c5-b5b9-72c721b2bb94" />
+
+
+<img width="644" height="1080" alt="image" src="https://github.com/user-attachments/assets/33c110e2-d4fe-4352-8d57-75ad722a5186" />
+
+
